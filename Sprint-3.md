@@ -79,11 +79,7 @@ _Jesús Dávila:_
 
 # Application Release
 
-## Flutter
 
-
-
-## Kotlin
 
 
 
