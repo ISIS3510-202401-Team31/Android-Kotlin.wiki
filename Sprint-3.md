@@ -97,8 +97,6 @@ _Daniel Garcia:_
 
 # Ethics Video
 
-# Application Release
-
 
 
 
@@ -108,22 +106,3 @@ _Daniel Garcia:_
 https://github.com/orgs/ISIS3510-202401-Team31/projects/3
 
 https://github.com/ISIS3510-202401-Team31/Android-Kotlin/milestone/2
-
-## Backend Project
-
-https://github.com/orgs/ISIS3510-202401-Team31/projects/4
-
-
-
-https://github.com/ISIS3510-202401-Team31/Backend/issues?q=is%3Aissue+is%3Aclosed
-
-https://github.com/ISIS3510-202401-Team31/Backend/milestones
-
-## Analytics Project
-
-https://github.com/orgs/ISIS3510-202401-Team31/projects/5
-
-
-https://github.com/ISIS3510-202401-Team31/Analytics/issues?q=is%3Aissue+is%3Aclosed
-
-https://github.com/ISIS3510-202401-Team31/Analytics/milestones
