@@ -13,6 +13,26 @@ _Jesús Dávila:_
 | **Storage Type** | Preferences |
 | **Stored DataType** | String, Boolean |
 
+_Daniel Garcia:_
+
+| **ID** |   02         |
+|--------|--------------|
+| **Event Description** | The user is trying to see the details of a restaurant and the connection is lost when trying to enter the view of RestaurantDetail |
+|  **System response**  | The system should detect that the connection was lost and does not allow the user to continue to the next view, the app keeps waiting for the connection to be restored |
+| **Possible Antipatterns** | 2, 4 |
+| **Caching + Retrieving strategy** | 2, 4 |
+| **Storage Type** | 2.c - 2.b |
+| **Stored DataType** | Dic, <key, value> |
+
+| **ID** |   03         |
+|--------|--------------|
+| **Event Description** | The user is trying to see the payment methods, the petition is sent but there is no answer of the server because of the lost of connectivity |
+|  **System response**  | The system should cancel the process and do not enters the profile view, the system waits till there is connection |
+| **Possible Antipatterns** | 2, 4 |
+| **Caching + Retrieving strategy** | 1, 2 |
+| **Storage Type** | 2.c - 2.b |
+| **Stored DataType** | Dic, <key, value> |
+
 
 # Business Questions
 
