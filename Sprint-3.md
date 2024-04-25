@@ -17,8 +17,8 @@ _Daniel Garcia:_
 
 | **ID** |   02         |
 |--------|--------------|
-| **Event Description** | The user is trying to see the details of a restaurant and the connection is lost when trying to enter the view of RestaurantDetail |
-|  **System response**  | The system should detect that the connection was lost and does not allow the user to continue to the next view, the app keeps waiting for the connection to be restored |
+| **Event Description** | The user is trying to make Sign Up on Unifood but the connection is lost when pushing the Sign Up button |
+|  **System response**  | The system should detect that the connection was lost and does not allow the user to continue to the next view, the app keeps waiting for the connection to be restored and sends a message to the user that the connection was lost |
 | **Possible Antipatterns** | 2, 4 |
 | **Caching + Retrieving strategy** | 2, 4 |
 | **Storage Type** | 2.c - 2.b |
@@ -26,8 +26,8 @@ _Daniel Garcia:_
 
 | **ID** |   03         |
 |--------|--------------|
-| **Event Description** | The user is trying to see the payment methods, the petition is sent but there is no answer of the server because of the lost of connectivity |
-|  **System response**  | The system should cancel the process and do not enters the profile view, the system waits till there is connection |
+| **Event Description** | The user is trying to login in Unifood app but the connection is lost when pushing the login button |
+|  **System response**  | The system should show a message that the connection was lost and do not allows the user to see the restaurant view, the system waits till there is connection |
 | **Possible Antipatterns** | 2, 4 |
 | **Caching + Retrieving strategy** | 1, 2 |
 | **Storage Type** | 2.c - 2.b |
