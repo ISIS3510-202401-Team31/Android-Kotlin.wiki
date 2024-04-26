@@ -77,6 +77,7 @@ _Daniel Garcia:_
 In this strategy, we use Kotlin coroutines to handle fetching data asynchronously and efficiently.
 
 * **Caching Strategy(ies):**
+In this strategy, cache is used for recommended restaurant data, generally, recommendedCache is used to cache recommended restaurant data. Before making a request to the network, the data is checked to see if it is cached, and if so, it is returned immediately, avoiding an unnecessary request to the network. If the data is not cached, requests are made to the network, and then the data is cached for future requests.
 
 **5. User Authentication functionality:** Authentication using email and password. (Sign up request name, email, password and password confirmation)
 * **Eventual connectivity Strategy(ies):** 
