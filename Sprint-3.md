@@ -74,6 +74,7 @@ _Daniel Garcia:_
 * **Local Storage Strategy(ies):** 
 
 * **Multi-Threading Strategy(ies):**
+In this strategy, we use Kotlin coroutines to handle fetching data asynchronously and efficiently.
 
 * **Caching Strategy(ies):**
 
