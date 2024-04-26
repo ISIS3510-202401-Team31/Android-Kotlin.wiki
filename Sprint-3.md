@@ -83,8 +83,10 @@ In this strategy, cache is used for recommended restaurant data, generally, reco
 * **Eventual connectivity Strategy(ies):** 
 
 * **Local Storage Strategy(ies):** 
+We use shared preferencees for saving the user and email on the device, this will allow to see the profile without looking up for extra information. The values of this file will update each time a user starts the session on the app or that the user creates a new profile on the Sign Up. The shared preferences is called UserData, that allows to save the email, name and uid for using it on the app.
 
 * **Multi-Threading Strategy(ies):**
+Use of tasks and listeners. We use tasks and listeners at the moment of creating users on the data base. We create a task when a document is uploaded on firebase and then we use the listener for making actions depending on the result of the asynchronus task. We also use coroutines for making petitions to the data base. We use coroutines for the business question of Sprint 2: showMostVisitedRestaurants, this coroutines are managed by the function launch of the lifecycle scope.
 
 * **Caching Strategy(ies):**
 
