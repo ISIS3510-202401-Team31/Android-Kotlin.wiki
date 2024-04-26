@@ -74,9 +74,7 @@ _Daniel Garcia:_
 In this strategy, we use Kotlin coroutines to handle fetching data asynchronously and efficiently. CoroutineScope is used with cache and disk memory management with Dispatchers.IO.
 
 * **Caching Strategy(ies):**
-In this strategy, the cache memory is used for the recommended restaurant data, in general, it is intended to use android.util.LruCache<K, V>, which is a cache implementation with replacement by the LRU (Least Recently Used) algorithm. .
-
-This algorithm has the advantage of automatically removing the least used entries when the cache reaches its maximum capacity, allowing for efficient use of memory. Since the data of recommended restaurants may change over time, which might be suitable for handling recommended restaurants.
+In this strategy, the cache memory is used for the recommended restaurant data, in general, it is intended to use android.util.LruCache<K, V>, which is a cache implementation with replacement by the LRU (Least Recently Used) algorithm. This algorithm has the advantage of automatically removing the least used entries when the cache reaches its maximum capacity, allowing for efficient use of memory. Since the data of recommended restaurants may change over time, which might be suitable for handling recommended restaurants.
 
 **5. User Authentication functionality:** Authentication using email and password. (Sign up request name, email, password and password confirmation)
 * **Eventual connectivity Strategy(ies):** 
