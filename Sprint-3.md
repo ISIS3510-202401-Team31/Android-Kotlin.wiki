@@ -65,6 +65,7 @@ _Daniel Garcia:_
 * **Local Storage Strategy(ies):** 
 
 * **Multi-Threading Strategy(ies):**
+In this feature, since we are talking about nearby restaurants using the user's location, it is important to use multithreading since it is necessary for the application to remain responsive and not blocked while loading the nearby restaurants while doing the operation and so on. Therefore, we apply multithreading, where the RestaurantViewModel coroutines are used to request data from the restaurant asynchronously in a secondary thread: Dispatcher.IO. Therefore, the restaurantActivity uses lifecycleScope to run showNearbyRestaurants asynchronously and protect the activity from lifecycle cancellation.
 
 * **Caching Strategy(ies):**
 
