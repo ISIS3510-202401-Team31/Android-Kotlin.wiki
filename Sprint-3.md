@@ -1,5 +1,3 @@
-# Corrections/Improvements from Sprint 2
-
 # Connectivity scenarios
 
 _Jesús Dávila:_
@@ -64,6 +62,7 @@ Carlos Pinto
 # Business Questions
 
 * Which dishes on the menu don't seem to be popular with customers or don't sell well? WHY: This question aims to identify potential pain points or inefficiencies within the restaurant's menu that could be negatively impacting customer satisfaction and sales performance. (Daniel Garcia)
+*Which are the less use time views of the app? WHY: This questions will help to identify possible unused or deprecated features or views in the app that could be improved or removed (Jesús Dávila)
 
 # Implemented Features
 
