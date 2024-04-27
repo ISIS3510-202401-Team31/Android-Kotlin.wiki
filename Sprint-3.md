@@ -42,6 +42,16 @@ _Daniel Garcia:_
 | **Storage Type** | 2.c - 2.b |
 | **Stored DataType** | Dic, <key, value> |
 
+Carlos Pinto 
+| **ID** |   04         |
+|--------|--------------|
+| **Event Description** | The user is viewing a list of recommended restaurants, and the connection is lost during the retrieval of restaurant data. |
+|  **System response**  | The system should present cached data (if available) to the user and notify them of the lost connection. Once the connection is restored, the system should refresh the list of recommended restaurants. |
+| **Possible Antipatterns** | 3, 4, 7|
+| **Caching + Retrieving strategy** | 2. Network falling back to cache |
+| **Storage Type** | 1a. Shared Preferences |
+| **Stored DataType** | List recommended restaurant |
+
 
 # Business Questions
 
