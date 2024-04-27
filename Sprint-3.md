@@ -67,26 +67,18 @@ Carlos Pinto
 
 # Implemented Features
 
-**1. Functionalities using phone´s sensors:** The restaurants shown have the distance between them and the user. 
+**1. Set the preferences of the app (_Jesús Dávila_)
 
-* **Eventual connectivity Strategy(ies):** 
+* **Eventual connectivity Strategy(ies):** The application verify if there is connection available to take the information of the dietary restrictions and tastes available to use from Firebase, if not a text will shown that is not possible to modify the dietary restrictions and the tastes. Also in the view to modify the restrictions if there is not connection to get the images from internet a generic image and a text will be shown to identify which dietary restriction or taste are the user selecting.
 
-* **Local Storage Strategy(ies):** 
+* **Local Storage Strategy(ies):** For this feature Local Preferences are used to save the user preferences and to make it available to other views that could need it, additionaly the Local Preferences are used to set the preferences view when the user will modify the preferences again.
 
-* **Multi-Threading Strategy(ies):**
+* **Multi-Threading Strategy(ies):** Two coroutines are used, one with the IO Dispatcher to get the information from Firebase and the other one with the Main Dispatcher to set the whole preferences view adapting it to the phone dimensions.
 
-* **Caching Strategy(ies):**
+* **Caching Strategy(ies):** Two caching structures to store the name of the diet restrictions and the tastes (ArrayMap<String, String>) also image caching in memory are used with the library Picasso to place the images of the restrictions and the tastes into the views and buttons.
 
-**2. Functionalities answering type 2 questions:** Show the distance between the campus and the user in his profile.
-* **Eventual connectivity Strategy(ies):** 
 
-* **Local Storage Strategy(ies):** 
-
-* **Multi-Threading Strategy(ies):**
-
-* **Caching Strategy(ies):**
-
-**3. Context Aware Functionality:** Filter just for nearby restaurants according to user´s location.
+**2. Context Aware Functionality:** Filter just for nearby restaurants according to user´s location.
 * **Eventual connectivity Strategy(ies):** 
 
 * **Local Storage Strategy(ies):** 
@@ -96,7 +88,7 @@ In this feature, since we are talking about nearby restaurants using the user's 
 
 * **Caching Strategy(ies):**
 
-**4. Smart Feature:** Show recommended restaurants for the user based on his preferences.
+**3. Smart Feature:** Show recommended restaurants for the user based on his preferences.
 
 * **Multi-Threading Strategy(ies):**
 In this strategy, we use Kotlin coroutines to handle fetching data asynchronously and efficiently. CoroutineScope is used with cache and disk memory management with Dispatchers.IO.
@@ -104,7 +96,7 @@ In this strategy, we use Kotlin coroutines to handle fetching data asynchronousl
 * **Caching Strategy(ies):**
 In this strategy, the cache memory is used for the recommended restaurant data, in general, it is intended to use android.util.LruCache<K, V>, which is a cache implementation with replacement by the LRU (Least Recently Used) algorithm. This algorithm has the advantage of automatically removing the least used entries when the cache reaches its maximum capacity, allowing for efficient use of memory. Since the data of recommended restaurants may change over time, which might be suitable for handling recommended restaurants.
 
-**5. User Authentication functionality:** Authentication using email and password. (Sign up request name, email, password and password confirmation)
+**4. User Authentication functionality:** Authentication using email and password. (Sign up request name, email, password and password confirmation)
 * **Eventual connectivity Strategy(ies):** 
 When the user is trying to make sign up or login and the mobile is without connection, there will be an advert that there is no internet and the fields of input and buttons will be blocked. When there is connection the app will show a message that there is connection and the fields will be unlocked.
 
@@ -117,7 +109,7 @@ Use of tasks and listeners. We use tasks and listeners at the moment of creating
 * **Caching Strategy(ies):**
 The user will have the chance to upload a profile picture in the profile View. This picture will be cached with picasso by this the user will have the possibility to look to the picture if there is any chance that the last version of internet is not available for downloading 
 
-**6. Functionalities using external services:** Show the restaurant´s detail with all the information provided by the backend.
+**5. Functionalities using external services:** Show the restaurant´s detail with all the information provided by the backend.
 * **Eventual connectivity Strategy(ies):** 
 
 * **Local Storage Strategy(ies):** 
