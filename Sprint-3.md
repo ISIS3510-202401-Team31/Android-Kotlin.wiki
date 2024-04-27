@@ -16,15 +16,15 @@ _Jesús Dávila:_
 | **ID** |   02         |
 |--------|--------------|
 | **Event Description** | The user are trying to modify its preferences but there is not connection |
-|  **System response**  | The system should detect that there is not connection and block the option of modify the diet restrictions and tastes modify option, also displays a text that says to the user that the option will be available when the app recovers connection |
-| **Possible Antipatterns** | Non-existent result notification |
+|  **System response**  | If it never have been used the system should detect that there is not connection and block the option of modify the diet restrictions and tastes modify option, also displays a text that says to the user that the option will be available when the app recovers connection, if the systema already has loaded a past preferences it should be showed |
+| **Possible Antipatterns** | Blocked App, Lost content, Non-existent result notification, Unavailable functionality after connection recovery |
 | **Caching + Retrieving strategy** | Online first - Network Falling Back to Cache |
 | **Storage Type** | Preferences |
 | **Stored DataType** | String, Boolean |
 
 _Daniel Garcia:_
 
-| **ID** |   02         |
+| **ID** |   03         |
 |--------|--------------|
 | **Event Description** | The user is trying to make Sign Up on Unifood but the connection is lost when pushing the Sign Up button |
 |  **System response**  | The system should detect that the connection was lost and does not allow the user to continue to the next view, the app keeps waiting for the connection to be restored and sends a message to the user that the connection was lost |
@@ -33,7 +33,7 @@ _Daniel Garcia:_
 | **Storage Type** | 2.c - 2.b |
 | **Stored DataType** | Dic, <key, value> |
 
-| **ID** |   03         |
+| **ID** |   04         |
 |--------|--------------|
 | **Event Description** | The user is trying to login in Unifood app but the connection is lost when pushing the login button |
 |  **System response**  | The system should show a message that the connection was lost and do not allows the user to see the restaurant view, the system waits till there is connection |
