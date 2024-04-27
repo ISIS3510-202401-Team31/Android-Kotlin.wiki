@@ -52,6 +52,14 @@ Carlos Pinto
 | **Storage Type** | 1a. Shared Preferences |
 | **Stored DataType** | List recommended restaurant |
 
+| **ID** |   06         |
+|--------|--------------|
+| **Event Description** | The user requests a list of nearby restaurants, and the connection is lost during the data retrieval process. |
+|  **System response**  | TThe system should detect the connection loss and present the user with a message indicating the lack of connectivity. It should allow the user to access cached data, if available, or prompt the user to try again later. Once the connection is restored, the system should refresh the list of nearby restaurants and update the UI accordingly. |
+| **Possible Antipatterns** | 3, 4, 6 , maybe 5|
+| **Caching + Retrieving strategy** | 2. Network falling back to cache  or 5. Cache then network|
+| **Storage Type** | 1a. Shared Preferences |
+| **Stored DataType** | List<RestaurantData> |
 
 # Business Questions
 
