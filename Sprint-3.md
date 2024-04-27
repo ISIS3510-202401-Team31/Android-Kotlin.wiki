@@ -6,8 +6,17 @@ _Jesús Dávila:_
 
 | **ID** |   01         |
 |--------|--------------|
-| **Event Description** | The user are saving his preferences of tastes and the connection is lost before push the accept button |
+| **Event Description** | The user are saving his preferences of tastes or diet restrictions and the connection is lost before push the accept button |
 |  **System response**  | The system should detect that the connection was lost and allow the user to continue, save the preferences selected locally and wait for connection to upload the preferences to Firebase |
+| **Possible Antipatterns** | Non-existent result notification |
+| **Caching + Retrieving strategy** | Online first - Network Falling Back to Cache |
+| **Storage Type** | Preferences |
+| **Stored DataType** | String, Boolean |
+
+| **ID** |   02         |
+|--------|--------------|
+| **Event Description** | The user are trying to modify its preferences but there is not connection |
+|  **System response**  | The system should detect that there is not connection and block the option of modify the diet restrictions and tastes modify option, also displays a text that says to the user that the option will be available when the app recovers connection |
 | **Possible Antipatterns** | Non-existent result notification |
 | **Caching + Retrieving strategy** | Online first - Network Falling Back to Cache |
 | **Storage Type** | Preferences |
