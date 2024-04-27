@@ -43,7 +43,7 @@ _Daniel Garcia:_
 | **Stored DataType** | Dic, <key, value> |
 
 Carlos Pinto 
-| **ID** |   04         |
+| **ID** |   05         |
 |--------|--------------|
 | **Event Description** | The user is viewing a list of recommended restaurants, and the connection is lost during the retrieval of restaurant data. |
 |  **System response**  | The system should present cached data (if available) to the user and notify them of the lost connection. Once the connection is restored, the system should refresh the list of recommended restaurants. |
