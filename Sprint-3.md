@@ -101,9 +101,7 @@ The user will have the chance to upload a profile picture in the profile View. T
 
 # Ethics Video
 
-
-
-
+https://uniandes-my.sharepoint.com/:v:/g/personal/j_davilap_uniandes_edu_co/ER_B9TRiFddHuIkzzLkT7a0BhhjwujQswZC_WRS06U6pkA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=SAGWUv
 
 # Tools Evidence
 ## Kotlin Project
