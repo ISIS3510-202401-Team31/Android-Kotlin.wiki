@@ -16,7 +16,7 @@ _Jesús Dávila:_
 | **ID** |   02         |
 |--------|--------------|
 | **Event Description** | The user are trying to modify its preferences but there is not connection |
-|  **System response**  | If it never have been used the system should detect that there is not connection and block the option of modify the diet restrictions and tastes modify option, also displays a text that says to the user that the option will be available when the app recovers connection, if the systema already has loaded a past preferences it should be showed |
+|  **System response**  | If it never have been used the system should detect that there is not connection and block the option of modify the diet restrictions and tastes modify option, also displays a text that says to the user that the option will be available when the app recovers connection, if the system already has loaded a past preferences it should be showed |
 | **Possible Antipatterns** | Blocked App, Lost content, Non-existent result notification, Unavailable functionality after connection recovery |
 | **Caching + Retrieving strategy** | Online first - Network Falling Back to Cache |
 | **Storage Type** | Preferences |
