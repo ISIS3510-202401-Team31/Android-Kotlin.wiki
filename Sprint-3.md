@@ -79,6 +79,7 @@ In this strategy, the cache memory is used for the recommended restaurant data, 
 
 **5. User Authentication functionality:** Authentication using email and password. (Sign up request name, email, password and password confirmation)
 * **Eventual connectivity Strategy(ies):** 
+When the user is trying to make sign up or login and the mobile is without connection, there will be an advert that there is no internet and the fields of input and buttons will be blocked. When there is connection the app will show a message that there is connection and the fields will be unlocked.
 
 * **Local Storage Strategy(ies):** 
 We use shared preferencees for saving the user and email on the device, this will allow to see the profile without looking up for extra information. The values of this file will update each time a user starts the session on the app or that the user creates a new profile on the Sign Up. The shared preferences is called UserData, that allows to save the email, name and uid for using it on the app.
@@ -87,6 +88,7 @@ We use shared preferencees for saving the user and email on the device, this wil
 Use of tasks and listeners. We use tasks and listeners at the moment of creating users on the data base. We create a task when a document is uploaded on firebase and then we use the listener for making actions depending on the result of the asynchronus task. We also use coroutines for making petitions to the data base. We use coroutines for the business question of Sprint 2: showMostVisitedRestaurants, this coroutines are managed by the function launch of the lifecycle scope.
 
 * **Caching Strategy(ies):**
+The user will have the chance to upload a profile picture in the profile View. This picture will be cached with picasso by this the user will have the possibility to look to the picture if there is any chance that the last version of internet is not available for downloading 
 
 **6. Functionalities using external services:** Show the restaurant´s detail with all the information provided by the backend.
 * **Eventual connectivity Strategy(ies):** 
