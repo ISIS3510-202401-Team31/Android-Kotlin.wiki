@@ -32,7 +32,21 @@ How to list the recommended restaurants requires using the recycler view several
 
 - Another proposal that we could apply is to improve the view of the elements of the views that use the restaurant view, which like Reduce the use of LinearLayout, try to change and use ConstraintLayout to reduce the depth of the view hierarchy, which can improve performance. And the other thing would be to optimize the use of CardView, at this moment I am using CardView either for its shadow effect, let's consider or implement if necessary or implement to obtain the same effect with ConstraintLayout.
 
+Below, the RestaurantListAdapter code will be shown before implementing micro-optimization in which the performance analysis results obtained previously were given:
+
+<img width="656" alt="beforeMicro1" src="https://github.com/ISIS3510-202401-Team31/Android-Kotlin/assets/98607003/4f1ff929-5be0-45d6-a23e-1206cf46d617">
+
 #### Implement micro-optimization
+
+The micro-optimization that was previously proposed is implemented, the use of binding, the possibility of changing with Glide with Picasso whether it can be improved or not, also the use of intent and other elements that have been proposed.
+
+<img width="715" alt="AfterOp1" src="https://github.com/ISIS3510-202401-Team31/Android-Kotlin/assets/98607003/90d144e4-9e2c-4bdc-a8e8-7c9ba9123315">
+<img width="602" alt="AfterOP2" src="https://github.com/ISIS3510-202401-Team31/Android-Kotlin/assets/98607003/5ccaf1cd-5d26-48db-8a8c-2b17dbf3f335">
+
+After implementing some micro-optimization and performing a performance capture using the Porfiling Tools tool, the following results were obtained:
+
+<img width="1226" alt="ProfilinOpt1" src="https://github.com/ISIS3510-202401-Team31/Android-Kotlin/assets/98607003/30e23622-2e9a-4c6b-b4b5-b982131666c4">
+
 
 ### 2. Login Activity:
 
