@@ -15,6 +15,11 @@ Before implementing the micro-optimization, both the level of GPU and memory con
 When you start the restaurant view, you get the following results:
 <img width="1232" alt="Profiling2" src="https://github.com/ISIS3510-202401-Team31/Android-Kotlin/assets/98607003/300c43c0-a98f-4f2d-b604-654a491b8efe">
 
+As can be seen, there is a large GPU consumption exceeding 50% and the memory used within the application is constantly increasing, reaching almost 512 MB. However, after a while when all the images have been loaded, we may notice a difference in GPU and Memory usage when a different preference such as "Dairy Free" is selected to list the restaurants according to that preference. Preferably, you get less memory consumption, which could be the proper use of memory by implementing caching and local memory strategies:
+
+<img width="1226" alt="Profilin3" src="https://github.com/ISIS3510-202401-Team31/Android-Kotlin/assets/98607003/edf38183-4e30-4bd7-ad38-beeccc61f86a">
+
+
 
 
 
