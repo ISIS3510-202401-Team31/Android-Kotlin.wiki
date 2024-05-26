@@ -17,6 +17,15 @@ As can be seen, there is a large CPU consumption exceeding 50% and the memory us
 
 <img width="1226" alt="Profilin3" src="https://github.com/ISIS3510-202401-Team31/Android-Kotlin/assets/98607003/edf38183-4e30-4bd7-ad38-beeccc61f86a">
 
+Now, we analyze a little more detail of CPU consumption thanks to the profiling tool, the majority of the consumption of said CPU and memory is due to the need to paint the views, along with the restaurants that are listed as closest restaurants, Recommended restaurants, most visited restaurants and so on, all of this requires computing power to be able to display them:
+
+<img width="875" alt="profiling4" src="https://github.com/ISIS3510-202401-Team31/Android-Kotlin/assets/98607003/3efcd79f-2499-4f28-8f3b-4e6cdae67c95">
+<img width="1223" alt="profiling5" src="https://github.com/ISIS3510-202401-Team31/Android-Kotlin/assets/98607003/3ac08646-ad9f-4e27-95f4-45bdf630ba6d">
+
+Based on these analyses, we could identify some possible improvements or apply micro-optimization in which we could reduce the level of CPU consumption for good practices. Below are some proposals in which we could implement: 
+
+1. How to list the recommended restaurants requires using the recycler view several times, in the current code we see that I am using viewHolder but with binding.
+
 
 2. Login Activity:
 
