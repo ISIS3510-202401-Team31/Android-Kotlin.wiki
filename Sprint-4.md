@@ -8,8 +8,6 @@ The value proposition of the app is to provide users with a seamless and compreh
 
 1. Restaurant Activity: 
 
-1. Restaurant Activity: 
-
 Before implementing the micro-optimization, both the level of GPU and memory consumption is evaluated when starting the view or some action within the RestaurantActivity using the tool that can observe the performance in Profiling Tools.
 
 When you start the restaurant view, you get the following results:
