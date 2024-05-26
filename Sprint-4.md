@@ -95,7 +95,7 @@ It's important to mention in this view that the usage of CPU and memory in this 
 * In multithreading, coroutines are also used such as DIspatcher.IO in the features in the new views that were created for Sprint 4. (Carlos Pinto)
 
 ### f. Caching strategy(ies).
-In the caching structure, Picasso is used for the images that will be loaded more efficiently in the business question, we have Glide for the images as well but for the restaurants, to reduce CPU and memory consumption. We have LruCache that will save restaurants and is updated after a period of time, in order to reduce repetitive calls to firestore. 
+* In the caching structure, Picasso is used for the images that will be loaded more efficiently in the business question, we have Glide for the images as well but for the restaurants, to reduce CPU and memory consumption. We have LruCache that will save restaurants and is updated after a period of time, in order to reduce repetitive calls to firestore. (Carlos Pinto)
 
 ## Ethics Video
 
