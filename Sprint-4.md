@@ -15,15 +15,23 @@
 
 ### a. Features  
 
+* New view of reviews, it shows all the reviews users have give to several restaurants on the app, also it allows the useer to make a new review on the app and it's saved on the reviews view of each user and in the reviews page in general. The button of reviews is on the profile view, to add a new review is on the reviews view.
+
 ### b.Bussines Question: 
 
 * Which dishes on the menu don't seem to be popular with customers or don't sell well? WHY: This question aims to identify potential pain points or inefficiencies within the restaurant's menu that could be negatively impacting customer satisfaction and sales performance. (Daniel Garcia)
 
 ### c. Eventual connectivity strategy(ies).
 
+* In profile view, if there is no connection on the device. There will be a message shown in the view that requests the user to reconnect the mobile to internet. Because of the connectivity problem, the reviews button will not be available until the mobile has connectivity again.
+
 ### d. Local storage strategy(ies).
 
+* In the reviews view, there will be a button that allows the user to look up for all the reviews the user has make during his history on the app. This is shown thanks to a share preferences, that saves all the reviews on the mobile and the user could look them up on this view.
+
 ### e. Multi-threading strategy(ies).
+
+* In the reviews view, we use a coroutine for looking up to all the reviews users have made of every restaurant on the app. This will allow us to look up for reviews in a more fastful way and the response on the view is a table of all the reviews, whit the name of the restaurant, the name of the user, the comment of the review and the calification the user gives the restaurant.
 
 ### f. Caching strategy(ies).
 
