@@ -20,9 +20,8 @@
 - SPRINT 4:
 
 ### b.Bussines Question: 
-- SPRINT 2: 
-- SPRINT 3:
-- SPRINT 4:
+
+
 
 ### c. Eventual connectivity strategy(ies).
 
