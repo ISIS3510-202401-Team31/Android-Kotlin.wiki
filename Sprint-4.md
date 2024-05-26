@@ -69,9 +69,13 @@ It's important to mention in this view that the usage of CPU and memory in this 
 
 * New view of reviews, it shows all the reviews users have give to several restaurants on the app, also it allows the useer to make a new review on the app and it's saved on the reviews view of each user and in the reviews page in general. The button of reviews is on the profile view, to add a new review is on the reviews view.
 
+* (Carlos Pinto) For the Sprint 2, the feature of listing recommended restaurants in the restaurant view was implemented, for the Sprint 3, the feature of listing the closest restaurants according to the cell phone's GPS was implemented, showing the restaurants close to the user.   For Sprint 4, the features of listing the details of the selected restaurant and listing the dishes or menu offered by said restaurant are implemented. The features of displaying the offers will also be implemented.
+
 ### b.Bussines Question: 
 
 * Which dishes on the menu don't seem to be popular with customers or don't sell well? WHY: This question aims to identify potential pain points or inefficiencies within the restaurant's menu that could be negatively impacting customer satisfaction and sales performance. (Daniel Garcia)
+
+* 
 
 ### c. Eventual connectivity strategy(ies).
 
