@@ -22,6 +22,7 @@ As can be seen, there is a large GPU consumption exceeding 50% and the memory us
 
 It's important to mention in this view that the usage of CPU and memory in this view is pretty low comparing it with other views of the app. So there is no need of using a micro-optimization strategy for making the view more efficient. The CPU usage is minimal at the point shown in the screenshot, indicating no significant processing is occurring during this period. The memory usage remains steady at around 70.2 MB, reflecting stable memory consumption without significant spikes or drops. This suggests efficient memory management and no memory leaks. Overall, the profiler data indicates that the LoginActivity performs efficiently in terms of memory usage and CPU activity, with a smooth transition to the subsequent activity without any apparent resource issues.
 
+<![image](https://github.com/ISIS3510-202401-Team31/Android-Kotlin/assets/69726976/35574b0a-4039-463d-850e-aa6e61bb9ca8)>
 
 
 
