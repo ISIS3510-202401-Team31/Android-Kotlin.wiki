@@ -46,6 +46,12 @@ The micro-optimization that was previously proposed is implemented, the use of b
 After implementing some micro-optimization and performing a performance capture using the Porfiling Tools tool, the following results were obtained:
 
 <img width="1226" alt="ProfilinOpt1" src="https://github.com/ISIS3510-202401-Team31/Android-Kotlin/assets/98607003/30e23622-2e9a-4c6b-b4b5-b982131666c4">
+<img width="1231" alt="ProfilinOp3" src="https://github.com/ISIS3510-202401-Team31/Android-Kotlin/assets/98607003/2c3aedc4-bd7a-49d0-88c2-3f317fe2a816">
+<img width="1219" alt="ProfilingOp2" src="https://github.com/ISIS3510-202401-Team31/Android-Kotlin/assets/98607003/69f761f0-cfc8-482c-9e23-8897434c505d">
+
+Based on this result with the analyzes that were previously obtained in the previous graphs, we can see that the level of CPU consumption has actually decreased and not only that, but also the memory consumption has decreased, since the memory used by the application does not reach up to more than 500MB, and as can be seen in the graph, the peak of CPU consumption is almost 60% and does not reach almost 80%, which is the CPU level consumed in the previous analysis before applying the micro-optimization. 
+
+Effectively reducing repetitive calls on view elements, switching from Piccasso to Glide and others like binding. All of this effectively improved performance in both CPU and memory.
 
 
 ### 2. Login Activity:
