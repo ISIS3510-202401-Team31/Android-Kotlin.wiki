@@ -15,6 +15,7 @@
 
 ### a. Features  
 - SPRINT 2:
+
 - SPRINT 3: 
 - SPRINT 4:
 
@@ -23,13 +24,14 @@
 - SPRINT 3:
 - SPRINT 4:
 
-### c.Eventual connectivity strategy(ies).
+### c. Eventual connectivity strategy(ies).
 
-### d.Local storage strategy(ies).
+### d. Local storage strategy(ies).
 
-### e.Multi-threading strategy(ies).
+### e. Multi-threading strategy(ies).
 
-### f.Caching strategy(ies)
+### f. Caching strategy(ies).
+
 
 ## ETHIC VIDEO
 
