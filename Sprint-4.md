@@ -6,7 +6,7 @@ The value proposition of the app is to provide users with a seamless and compreh
 
 # Micro-optimization Strategies
 
-1. Restaurant Activity: 
+##### 1. Restaurant Activity: 
 
 Before implementing the micro-optimization, both the level of GPU and memory consumption is evaluated when starting the view or some action within the RestaurantActivity using the tool that can observe the performance in Profiling Tools.
 
@@ -27,7 +27,7 @@ Based on these analyses, we could identify some possible improvements or apply m
 1. How to list the recommended restaurants requires using the recycler view several times, in the current code we see that I am using viewHolder but with binding.
 
 
-2. Login Activity:
+###### 2. Login Activity:
 
 It's important to mention in this view that the usage of CPU and memory in this view is pretty low comparing it with other views of the app. So there is no need of using a micro-optimization strategy for making the view more efficient. The CPU usage is minimal at the point shown in the screenshot, indicating no significant processing is occurring during this period. The memory usage remains steady at around 70.2 MB, reflecting stable memory consumption without significant spikes or drops. This suggests efficient memory management and no memory leaks. Overall, the profiler data indicates that the LoginActivity performs efficiently in terms of memory usage and CPU activity, with a smooth transition to the subsequent activity without any apparent resource issues.
 
