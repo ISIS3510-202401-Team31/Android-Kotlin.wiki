@@ -92,8 +92,13 @@ It's important to mention in this view that the usage of CPU and memory in this 
 ### f. Caching strategy(ies).
 
 
-## ETHIC VIDEO
+## Ethics Video
 
 # Evidence Repository Tools 
+
+## Kotlin Project
+https://github.com/orgs/ISIS3510-202401-Team31/projects/3
+
+https://github.com/ISIS3510-202401-Team31/Android-Kotlin/milestone/3
 
 
