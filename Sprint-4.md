@@ -106,7 +106,7 @@ Effectively reducing repetitive calls on view elements, switching from Piccasso 
 ### f. Caching strategy(ies).
 * In the caching structure, Picasso is used for the images that will be loaded more efficiently in the business question, we have Glide for the images as well but for the restaurants, to reduce CPU and memory consumption. We have LruCache that will save restaurants and is updated after a period of time, in order to reduce repetitive calls to firestore. (Carlos Pinto)
 
-* (Jesús Dávila) An ArrayMap caching structure will be used to allocate all of the restaurants user points information from FireStore to be processed later by the system.
+* (Jesús Dávila) An ArrayMap caching structure will be used to allocate all of the restaurants user points information from FireStore to be processed later by the system. Also, Picasso image cache will be used to have the restaurant's images available in order to show it to the user even if there is not connection avilable.
 
 ## Ethics Video
 
