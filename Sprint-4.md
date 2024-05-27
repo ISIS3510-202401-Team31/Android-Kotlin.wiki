@@ -99,6 +99,8 @@ Effectively reducing repetitive calls on view elements, switching from Piccasso 
 
 ## Ethics Video
 
+https://uniandes-my.sharepoint.com/:v:/g/personal/j_davilap_uniandes_edu_co/EZOx8hHd3AhIqfKsR0UZVhABE7ac1fx7Y0ZBqKK--JAnGg?e=l2Z8Yz
+
 # Evidence Repository Tools 
 
 ## Kotlin Project
