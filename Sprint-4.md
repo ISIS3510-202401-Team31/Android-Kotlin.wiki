@@ -60,6 +60,40 @@ Effectively reducing repetitive calls on view elements, switching from Piccasso 
 
 ![image](https://github.com/ISIS3510-202401-Team31/Android-Kotlin/assets/69726976/35574b0a-4039-463d-850e-aa6e61bb9ca8)
 
+### 3. Preferences Activity:
+
+(Jesús Dávila) When I use the profiler to evaluate the performance of the app in this view we can see that the view does not consume so much CPU, the high levels of consumption are the moments when a view is released and this levels does not exceed 37% of CPU, in terms of memory it appears to be like constant, the graphic does not give us clue of memory leaks at the beginning, the high levels of memory are around 111MB which is not a lot.
+
+![First Profiling](https://github.com/ISIS3510-202401-Team31/Android-Kotlin/assets/69691593/7e616305-5264-478b-a0a2-e5faf9c9b8fb)
+
+In order to apply micro-optimizations to the code I use Lint to see improvement opportunities by modify the code
+
+![Lint suggestions](https://github.com/ISIS3510-202401-Team31/Android-Kotlin/assets/69691593/6cdbc7e0-ff93-42ae-9332-1b56fbd92f53)
+
+The most high problem identified by Lint is the fact that the LayoutInflater does not have a root, in this case is because we are inflating the whole view, also Lint identify a possible memory leak due to the Singleton class that saves an instance of FireStore in order that many Repositories can access to the same instance of the database, however, Lint says thath have a long time instance this could be a memory leak.
+
+![Lint analysis](https://github.com/ISIS3510-202401-Team31/Android-Kotlin/assets/69691593/172a80cd-ec6b-45f4-8842-85483e3c6ea0)
+
+Because the app works with this FireStore instance I omitted this for a while because this Singleton class is needed to support many functions of the app.
+
+Sreaching for more oportunities of micro-optimization I try to analize the overdrawing of the view and I can see that the main images showed by Picasso have a 4x overdraw level, this is expected because the images are taken from the internet and most of it does not have transparent background.
+
+![Overdrawing 1](https://github.com/ISIS3510-202401-Team31/Android-Kotlin/assets/69691593/95ef9e79-c8b9-4965-90d2-144d2460d405)
+![Overdrawing 2](https://github.com/ISIS3510-202401-Team31/Android-Kotlin/assets/69691593/cce128d2-acca-4f5d-984a-c57c7493b0d1)
+
+
+I consider that I exceeded the use of findViewById and this could influence in the drawing time of the view
+
+![findViewById](https://github.com/ISIS3510-202401-Team31/Android-Kotlin/assets/69691593/924ef25b-8415-4cda-a59c-563b5aee1bd8)
+
+So, I change it to the use of Binding in terms to spend a little less in the render time
+
+![image](https://github.com/ISIS3510-202401-Team31/Android-Kotlin/assets/69691593/cbe3b800-5239-4209-ae36-2af03035257c)
+
+
+With this I run the profiler again and it seems to be almost the same behavior, it is true that the amount of maximum memory on the view is a little bit less than before with a maximum of 106 MB, but in terms of CPU it had a significant reduce on the maximum levels of consumption to only 10% of the CPU
+
+![Second Profiling](https://github.com/ISIS3510-202401-Team31/Android-Kotlin/assets/69691593/61b144d2-bb0e-4a94-a2b8-8ac462bac1ff)
 
 
 # Implementation of Sprint 4 elements.
@@ -67,7 +101,7 @@ Effectively reducing repetitive calls on view elements, switching from Piccasso 
 
 ### a. Features  
 
-* (Daniel Garcia) New view of reviews, it shows all the reviews users have give to several restaurants on the app, also it allows the useer to make a new review on the app and it's saved on the reviews view of each user and in the reviews page in general. The button of reviews is on the profile view, to add a new review is on the reviews view.
+* (Daniel Garcia) New view of reviews, it shows all the reviews users have give to several restaurants on the app, also it allows the user to make a new review on the app and it's saved on the reviews view of each user and in the reviews page in general. The button of reviews is on the profile view, to add a new review is on the reviews view.
 
 * (Carlos Pinto) For the Sprint 2, the feature of listing recommended restaurants in the restaurant view was implemented, for the Sprint 3, the feature of listing the closest restaurants according to the cell phone's GPS was implemented, showing the restaurants close to the user.   For Sprint 4, the features of listing the details of the selected restaurant and listing the dishes or menu offered by said restaurant are implemented. The features of displaying the offers will also be implemented.
 
