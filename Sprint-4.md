@@ -71,16 +71,21 @@ Effectively reducing repetitive calls on view elements, switching from Piccasso 
 
 * (Carlos Pinto) For the Sprint 2, the feature of listing recommended restaurants in the restaurant view was implemented, for the Sprint 3, the feature of listing the closest restaurants according to the cell phone's GPS was implemented, showing the restaurants close to the user.   For Sprint 4, the features of listing the details of the selected restaurant and listing the dishes or menu offered by said restaurant are implemented. The features of displaying the offers will also be implemented.
 
-### b.Bussines Question: 
+* (Jesús Dávila) The user can see the amount of points that he/she has earned and redeemed, also the amount of available points. These points allows the user to redeem offers from the restaurant where he/she has earned the points. The button to access this view and information is on the profile view by clicking on the text "View and manage your loyalty points"
+
+### b. Business Question: 
 
 * Which dishes on the menu don't seem to be popular with customers or don't sell well? WHY: This question aims to identify potential pain points or inefficiencies within the restaurant's menu that could be negatively impacting customer satisfaction and sales performance. (Daniel Garcia)
 
-* 
+* Which plates have a good rating (>3) and also a comment that shows a good detail of the user experience? WHY: This question could help us to know if the feature of giving comments to the plates really is used or only the users prefer to give a numeric rating, also this could be used in order to know which plates are the most well rated ones. (Jesús Dávila)
 
 ### c. Eventual connectivity strategy(ies).
 
 * (Daniel Garcia) In profile view, if there is no connection on the device. There will be a message shown in the view that requests the user to reconnect the mobile to internet. Because of the connectivity problem, the reviews button will not be available until the mobile has connectivity again.
+
 * I used NetworkObservable to detect changes in network connectivity. This component observes the connection status and notifies observers when the connection is lost or reestablished. Following this, when the connection is lost, a notification will be shown indicating to the user that the connection was lost, some functionalities will be blocked, but the images will not be blurred but rather they will try to show the images saved in the cache and continue showing the data on the cell phone. When the connection is recovered, you will be notified that the connection has been reestablished and is updated.(Carlos Pinto)
+
+* (Jesús Dávila) In the points view, first the system should verify that there is connection, if not, the information showed to the user will be the information saved on disk or cache which will be an old version of the summary of points that the user have. When the system detects that there is connectivity available again, it should update the information from the database.
 
 ### d. Local storage strategy(ies).
 
@@ -88,14 +93,20 @@ Effectively reducing repetitive calls on view elements, switching from Piccasso 
 
 * Caching is used to save temporary data such as recommended restaurants or nearby restaurants. Following this, SharedPreferences is used for the data as user preferences for persistence. On the other hand, local storage will be created with Room for restaurant data if it exceeds requests to FireStore Firebase.(Carlos Pinto)
 
+* (Jesús Dávila) For the points view app-specific files (a json file) will be used to save at least the 5 main restaurants where the user have points, this in order to accomplish the eventual connectivity scenario
+
 ### e. Multi-threading strategy(ies).
 
 * (Daniel Garcia) In the reviews view, we use a coroutine for looking up to all the reviews users have made of every restaurant on the app. This will allow us to look up for reviews in a more fastful way and the response on the view is a table of all the reviews, whit the name of the restaurant, the name of the user, the comment of the review and the calification the user gives the restaurant.
 
 * In multithreading, coroutines are also used such as DIspatcher.IO in the features in the new views that were created for Sprint 4. (Carlos Pinto)
 
+* (Jesús Dávila) For the points view when the user have connection a Coroutine with a IO dispatcher will be in charge of get the information from Firestore. When the user have the information of the points of each restaurants another Coroutine with a Default dispatcher will be in charge of sort the restaurants by the amount of available points to show the first 5 to the user.
+
 ### f. Caching strategy(ies).
 * In the caching structure, Picasso is used for the images that will be loaded more efficiently in the business question, we have Glide for the images as well but for the restaurants, to reduce CPU and memory consumption. We have LruCache that will save restaurants and is updated after a period of time, in order to reduce repetitive calls to firestore. (Carlos Pinto)
+
+* (Jesús Dávila) An ArrayMap caching structure will be used to allocate all of the restaurants user points information from FireStore to be processed later by the system.
 
 ## Ethics Video
 
