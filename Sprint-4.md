@@ -67,7 +67,7 @@ Effectively reducing repetitive calls on view elements, switching from Piccasso 
 
 ### a. Features  
 
-* New view of reviews, it shows all the reviews users have give to several restaurants on the app, also it allows the useer to make a new review on the app and it's saved on the reviews view of each user and in the reviews page in general. The button of reviews is on the profile view, to add a new review is on the reviews view.
+* (Daniel Garcia) New view of reviews, it shows all the reviews users have give to several restaurants on the app, also it allows the useer to make a new review on the app and it's saved on the reviews view of each user and in the reviews page in general. The button of reviews is on the profile view, to add a new review is on the reviews view.
 
 * (Carlos Pinto) For the Sprint 2, the feature of listing recommended restaurants in the restaurant view was implemented, for the Sprint 3, the feature of listing the closest restaurants according to the cell phone's GPS was implemented, showing the restaurants close to the user.   For Sprint 4, the features of listing the details of the selected restaurant and listing the dishes or menu offered by said restaurant are implemented. The features of displaying the offers will also be implemented.
 
@@ -79,18 +79,18 @@ Effectively reducing repetitive calls on view elements, switching from Piccasso 
 
 ### c. Eventual connectivity strategy(ies).
 
-* In profile view, if there is no connection on the device. There will be a message shown in the view that requests the user to reconnect the mobile to internet. Because of the connectivity problem, the reviews button will not be available until the mobile has connectivity again.
+* (Daniel Garcia) In profile view, if there is no connection on the device. There will be a message shown in the view that requests the user to reconnect the mobile to internet. Because of the connectivity problem, the reviews button will not be available until the mobile has connectivity again.
 * I used NetworkObservable to detect changes in network connectivity. This component observes the connection status and notifies observers when the connection is lost or reestablished. Following this, when the connection is lost, a notification will be shown indicating to the user that the connection was lost, some functionalities will be blocked, but the images will not be blurred but rather they will try to show the images saved in the cache and continue showing the data on the cell phone. When the connection is recovered, you will be notified that the connection has been reestablished and is updated.(Carlos Pinto)
 
 ### d. Local storage strategy(ies).
 
-* In the reviews view, there will be a button that allows the user to look up for all the reviews the user has make during his history on the app. This is shown thanks to a share preferences, that saves all the reviews on the mobile and the user could look them up on this view.
+* (Daniel Garcia) In the reviews view, there will be a button that allows the user to look up for all the reviews the user has make during his history on the app. This is shown thanks to a share preferences, that saves all the reviews on the mobile and the user could look them up on this view.
 
 * Caching is used to save temporary data such as recommended restaurants or nearby restaurants. Following this, SharedPreferences is used for the data as user preferences for persistence. On the other hand, local storage will be created with Room for restaurant data if it exceeds requests to FireStore Firebase.(Carlos Pinto)
 
 ### e. Multi-threading strategy(ies).
 
-* In the reviews view, we use a coroutine for looking up to all the reviews users have made of every restaurant on the app. This will allow us to look up for reviews in a more fastful way and the response on the view is a table of all the reviews, whit the name of the restaurant, the name of the user, the comment of the review and the calification the user gives the restaurant.
+* (Daniel Garcia) In the reviews view, we use a coroutine for looking up to all the reviews users have made of every restaurant on the app. This will allow us to look up for reviews in a more fastful way and the response on the view is a table of all the reviews, whit the name of the restaurant, the name of the user, the comment of the review and the calification the user gives the restaurant.
 
 * In multithreading, coroutines are also used such as DIspatcher.IO in the features in the new views that were created for Sprint 4. (Carlos Pinto)
 
